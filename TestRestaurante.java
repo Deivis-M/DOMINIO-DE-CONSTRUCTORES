@@ -3,33 +3,23 @@ package com.krakedev;
 public class TestRestaurante {
 
 	public static void main(String[] args) {
-		System.out.println("==========Restaurante 1 : Creado ==========");
-		Restaurante rest1 = new Restaurante();
+		System.out.println("==========Restaurante 1==========");
+		Restaurante rest1 = new Restaurante("La esquina");
 		System.out.println("Nombre: "+rest1.getNombre());
 		System.out.println("Direccion: "+rest1.getDireccion());
 		System.out.println("Calificacion: "+rest1.getCalificacion());
 		
-		System.out.println("==========Restaurante 1 : Modificado ==========");
-		rest1.setNombre("La esquina");
-		rest1.setDireccion("Av . Amazonas 245");
-		rest1.setCalificacion(4.7f); 
-		System.out.println("Nombre: "+rest1.getNombre());
-		System.out.println("Direccion: "+rest1.getDireccion());
-		System.out.println("Calificacion: "+rest1.getCalificacion());
-		
-		System.out.println("==========Restaurante 2 : Creado ==========");
-		Restaurante rest2 = new Restaurante();
+		System.out.println("==========Restaurante 2 : Cre==========");
+		Restaurante rest2 = new Restaurante("Sabor Andino", 4.2);
 		System.out.println("Nombre: "+rest2.getNombre() );
 		System.out.println("Direccion: "+rest2.getDireccion());
 		System.out.println("Calificacion: "+rest2.getCalificacion());
 		
-		System.out.println("==========Restaurante 2 : Modificado ==========");
-		rest2.setNombre("Sabor Andino");
-		rest2.setDireccion("Calle Sucre 110");
-		rest2.setCalificacion(4.2f);
-		System.out.println("Nombre: "+rest2.getNombre());
-		System.out.println("Direccion: "+rest2.getDireccion());
-		System.out.println("Calificacion: "+rest2.getCalificacion());
+		System.out.println("==========Restaurante 3==========");
+		Restaurante rest3 = new Restaurante("Chifa","Calle Sucre 10",4.5);
+		System.out.println("Nombre: "+rest3.getNombre() );
+		System.out.println("Direccion: "+rest3.getDireccion());
+		System.out.println("Calificacion: "+rest3.getCalificacion());
 		
 	}
 

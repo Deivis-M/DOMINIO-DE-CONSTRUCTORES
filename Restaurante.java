@@ -4,6 +4,22 @@ public class Restaurante {
 	
 	private String nombre;
 	private String direccion;
+	private double calificacion;
+	
+	public Restaurante(String nombre) {
+		this.nombre = nombre;
+	}
+	public Restaurante(String nombre,double calificacion) {
+		this.nombre = nombre;
+		this.calificacion = calificacion;
+	}
+	
+	public Restaurante(String nombre,String direccion,double calificacion) {
+		this.nombre = nombre;
+		this.direccion=direccion;
+		this.calificacion=calificacion;
+	}
+	
 	public String getNombre() {
 		return nombre;
 	}
@@ -16,12 +32,12 @@ public class Restaurante {
 	public void setDireccion(String direccion) {
 		this.direccion = direccion;
 	}
-	public float getCalificacion() {
+	public double getCalificacion() {
 		return calificacion;
 	}
-	public void setCalificacion(float calificacion) {
+	public void setCalificacion(double calificacion) {
 		this.calificacion = calificacion;
 	}
-	private float calificacion;
+
 	
 }
