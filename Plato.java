@@ -6,6 +6,31 @@ public class Plato {
 	private String tipo;
 	private double precio;
 	private boolean disponible;
+	
+	public Plato(String nombre, double precio) {
+		this.nombre = nombre;
+		this.precio = precio;
+	}
+	
+	public Plato(String nombre , String tipo, boolean disponible) {
+		this.nombre = nombre ;
+		this.tipo = tipo ;
+		this.disponible = disponible;
+	}
+	
+	public Plato(String tipo , boolean disponible) {
+		this.tipo = tipo;
+		this.disponible = disponible;
+	}
+	
+	public Plato(String nombre,String tipo,double precio,boolean disponible) {
+		this.nombre =  nombre ;
+		this.tipo = tipo ;
+		this.precio = precio;
+		this.disponible=disponible;
+	}
+	
+	
 	public String getNombre() {
 		return nombre;
 	}
